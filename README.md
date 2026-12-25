@@ -1,4 +1,4 @@
-# PySpark RAG Ingestion Pipeline
+# Bronze2Vector: PySpark RAG Ingestion Pipeline
 
 A scalable, Medallion-architecture (**Bronze → Silver → Gold**) document ingestion pipeline built with **PySpark**, **Apache Arrow**, and **FastEmbed (ONNX)**. It transforms raw text files into cleaned, deduplicated, overlapping chunks and batch-computed vector embeddings stored in **Parquet**, ready for downstream vector databases or RAG agents.
 
